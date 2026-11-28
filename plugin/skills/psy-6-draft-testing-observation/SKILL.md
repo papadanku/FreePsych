@@ -1,6 +1,6 @@
 ---
 name: psy-6-draft-testing-observation
-description: Converts testing observation notes, behavioral metrics, and subtest observations into narrative paragraph-form summaries for psychoeducational evaluation reports (Section E6 C: Observations During Testing). Use when drafting or formatting testing observation summaries for school psychologists or special education teachers.
+description: Converts testing observation notes, behavioral metrics, and subtest observations into narrative paragraph-form summaries for psychoeducational evaluation reports (Section E6 C - Observations During Testing). Use when drafting or formatting testing observation summaries for school psychologists or special education teachers.
 ---
 
 # E6 Draft Testing Observation
