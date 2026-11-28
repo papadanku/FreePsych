@@ -15,8 +15,8 @@ Convert raw grade data or report card marks into a structured Markdown table, au
 ## Steps
 
 1. **Detect the Table Format**
-    - **Quarters Only**: Use `assets/quarters-template.md` (`Area` + `QTR 1` to `QTR 4`) when the raw data only contains quarterly marks.
-    - **Quarters and Progress**: Use `assets/quarters-progress-template.md` (`Course` + `QTR 1`/`PRG 1` through `QTR 4`/`PRG 4`) when the raw data includes progress report (`PRG`) marks alongside quarterly marks.
+    - **Quarters Only**: Use [`Area` + `QTR 1` to `QTR 4`](assets/quarters-template.md) when the raw data only contains quarterly marks.
+    - **Quarters and Progress**: Use [`Course` + `QTR 1`/`PRG 1` through `QTR 4`/`PRG 4`](assets/quarters-progress-template.md) when the raw data includes progress report (`PRG`) marks alongside quarterly marks.
 2. **Preserve Order and Course Descriptions**
     - Keep all courses or areas in the exact order they appear in the raw data.
     - Do not alter, abbreviate, or shorten course titles or area descriptions.

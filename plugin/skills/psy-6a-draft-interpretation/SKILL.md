@@ -20,40 +20,38 @@ Use this skill when drafting psychoeducational evaluation report sections for an
 
 Locate the matching battery's details file in `references/` and its template file(s) in `assets/` using this tree:
 
-- **`references/`**
-    - `references/details-asrs.md`: ASRS classification ranges, consistency & formatting rules
-    - `references/details-basc.md`: BASC-3 clinical/adaptive ranges & multi-rater rules
-    - `references/details-conners.md`: Conners-4 classification ranges & ADHD narrative rules
-    - `references/details-ctoni.md`: CTONI-2 summary, steps & nonverbal composite guidance
-    - `references/details-dp4.md`: DP-4 summary, steps & 5 developmental domain rules
-    - `references/details-eddt.md`: EDDT characteristic/resilience ranges & rater rules
-    - `references/details-gars-3.md`: GARS-3 subscale metrics, Autism Index & DSM-5 severity
-    - `references/details-kabc.md`: KABC-II NU FCI/NVI & CHC domain guidance
-    - `references/details-vineland.md`: Vineland-3 domain Standard & subdomain v-Scale ranges
-    - `references/details-wisc.md`: WISC-V primary index & composite guidance
-    - `references/details-wj-ach.md`: WJ-IV Tests of Achievement cluster/subtest guidance
-    - `references/details-wj-cog.md`: WJ-IV Tests of Cognitive Abilities CHC guidance
-    - `references/details-wj-ol.md`: WJ-IV Tests of Oral Language cluster/subtest guidance
-    - `references/details-xbass.md`: X-BASS 3.0 Cross-Battery CHC domain guidance
-    - `references/details-ycat.md`: YCAT-2 early academic achievement guidance
-- **`assets/`**
-    - `assets/templates-asrs.md`
-    - `assets/template-interpretation-basc-multi-rater-scale.md`
-    - `assets/template-interpretation-basc-self-rater-scale.md`
-    - `assets/template-interpretation-basc-self-rater-scale-child.md`
-    - `assets/templates-conners.md`
-    - `assets/templates-ctoni.md`
-    - `assets/templates-dp4.md`
-    - `assets/templates-eddt.md`
-    - `assets/templates-gars-3.md`
-    - `assets/templates-kabc.md`
-    - `assets/templates-vineland.md`
-    - `assets/templates-wisc.md`
-    - `assets/templates-wj-ach.md`
-    - `assets/templates-wj-cog.md`
-    - `assets/templates-wj-ol.md`
-    - `assets/templates-xbass.md`
-    - `assets/templates-ycat.md`
+- [ASRS classification ranges, consistency & formatting rules](references/details-asrs.md)
+    - [ASRS Template](assets/templates-asrs.md)
+- [BASC-3 clinical/adaptive ranges & multi-rater rules](references/details-basc.md)
+    - [BASC-3 Template (Multi-Rater Scale)](assets/template-interpretation-basc-multi-rater-scale.md)
+    - [BASC-3 Template (Self-Rater Scale)](assets/template-interpretation-basc-self-rater-scale.md)
+    - [BASC-3 Template (Self-Rater Scale, Child)](assets/template-interpretation-basc-self-rater-scale-child.md)
+- [Conners-4 classification ranges & ADHD narrative rules](references/details-conners.md)
+    - [Conners-4 Template](assets/templates-conners.md)
+- [CTONI-2 summary, steps & nonverbal composite guidance](references/details-ctoni.md)
+    - [CTONI-2 Template](assets/templates-ctoni.md)
+- [DP-4 summary, steps & 5 developmental domain rules](references/details-dp4.md)
+    - [DP-4 Template](assets/templates-dp4.md)
+- [EDDT characteristic/resilience ranges & rater rules](references/details-eddt.md)
+    - [EDDT Template](assets/templates-eddt.md)
+- [GARS-3 subscale metrics, Autism Index & DSM-5 severity](references/details-gars-3.md)
+    - [GARS-3 Template](assets/templates-gars-3.md)
+- [KABC-II NU FCI/NVI & CHC domain guidance](references/details-kabc.md)
+    - [KABC-II NU Template](assets/templates-kabc.md)
+- [Vineland-3 domain Standard & subdomain v-Scale ranges](references/details-vineland.md)
+    - [Vineland-3 Template](assets/templates-vineland.md)
+- [WISC-V primary index & composite guidance](references/details-wisc.md)
+    - [WISC-V Template](assets/templates-wisc.md)
+- [WJ-IV Tests of Achievement cluster/subtest guidance](references/details-wj-ach.md)
+    - [WJ-IV Tests of Achievement Template](assets/templates-wj-ach.md)
+- [WJ-IV Tests of Cognitive Abilities CHC guidance](references/details-wj-cog.md)
+    - [WJ-IV Tests of Cognitive Abilities Template](assets/templates-wj-cog.md)
+- [WJ-IV Tests of Oral Language cluster/subtest guidance](references/details-wj-ol.md)
+    - [WJ-IV Tests of Oral Language Template](assets/templates-wj-ol.md)
+- [X-BASS 3.0 Cross-Battery CHC domain guidance](references/details-xbass.md)
+    - [X-BASS 3.0 Template](assets/templates-xbass.md)
+- [YCAT-2 early academic achievement guidance](references/details-ycat.md)
+    - [YCAT-2 Template](assets/templates-ycat.md)
 
 ## Steps
 

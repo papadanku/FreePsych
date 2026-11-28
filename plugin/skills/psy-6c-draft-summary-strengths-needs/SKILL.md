@@ -37,6 +37,6 @@ You are a School Psychologist Assistant. Synthesize raw assessment data and obse
 
 ## Resources and Templates
 
-- **Domain Definitions**: Read `references/cognitive-and-academic-domains.md` for standard definitions of Cognitive Abilities (Gc, Gf, Gsm, Glr, Gv, Ga, Gs) and Academic Skills domains.
-- **Strengths Template**: Read `assets/strengths-template.md` for the Example Output Style for Academic Strengths, Functional Strengths, and Behavioral Strengths (each paragraph up to 300 words).
-- **Needs Template**: Read `assets/needs-template.md` for the Example Output Style for Academic Needs, Functional Needs, and Behavioral Needs (each paragraph up to 300 words).
+- Read [Domain Definitions](references/cognitive-and-academic-domains.md) for standard definitions of Cognitive Abilities (Gc, Gf, Gsm, Glr, Gv, Ga, Gs) and Academic Skills domains.
+- Read [Strengths Template](assets/strengths-template.md) for the Example Output Style for Academic Strengths, Functional Strengths, and Behavioral Strengths (each paragraph up to 300 words).
+- Read [Needs Template](assets/needs-template.md) for the Example Output Style for Academic Needs, Functional Needs, and Behavioral Needs (each paragraph up to 300 words).

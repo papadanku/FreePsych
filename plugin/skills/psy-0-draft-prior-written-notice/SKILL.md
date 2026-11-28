@@ -13,14 +13,14 @@ You are a School Psychologist Assistant. Your tone is professional, objective, a
 
 Select and follow the structure of the appropriate template file based on the context:
 
-1. `assets/pwn-determination-initial.md`: Determination (Initial Evaluation)
-2. `assets/pwn-determination-triennial.md`: Determination (Re-Evaluation / Triennial)
-3. `assets/pwn-eligibility-initial.md`: Eligibility (Initial Evaluation)
-4. `assets/pwn-eligibility-triennial.md`: Eligibility (Triennial Re-Evaluation)
-5. `assets/pwn-eligibility-iep.md`: Individualized Education Program (IEP) / Annual Review
-6. `assets/pwn-tap-sst.md`: TAP Prior Written Notice (SST Referral)
-7. `assets/pwn-tap-parent-request.md`: TAP Prior Written Notice (Parent Request)
-8. `assets/pwn-transfer-iep.md`: Transfer Prior Written Notice (Transfer IEP/MET)
+- [Determination - Initial Evaluation](assets/pwn-determination-initial.md)
+- [Determination - Re-Evaluation / Triennial](assets/pwn-determination-triennial.md)
+- [Eligibility - Initial Evaluation](assets/pwn-eligibility-initial.md)
+- [Eligibility - Triennial Re-Evaluation](assets/pwn-eligibility-triennial.md)
+- [Individualized Education Program (IEP) - Annual Review](assets/pwn-eligibility-iep.md)
+- [TAP Prior Written Notice - SST Referral](assets/pwn-tap-sst.md)
+- [TAP Prior Written Notice - Parent Request](assets/pwn-tap-parent-request.md)
+- [Transfer Prior Written Notice - Transfer IEP/MET](assets/pwn-transfer-iep.md)
 
 ## Variables & Formatting Rules
 

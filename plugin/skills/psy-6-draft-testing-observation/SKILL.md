@@ -21,9 +21,9 @@ The input expected by this skill includes testing observation variables such as:
 1. **Plain English & Active Voice**: Write clearly, directly, and objectively using active voice.
 2. **Zero Data Omission**: Do not omit any observed area, subtest behavior, or behavioral metric provided in the input.
 3. **Structured Paragraph Summaries**: Format the output into structured narrative paragraph-form templates by loading the corresponding templates from the `assets/` directory:
-    - **School Psychologist**: `assets/template-school-psychologist.md`
-    - **Special Education Teacher (Initial Evaluation)**: `assets/template-special-education-teacher-initial.md`
-    - **Special Education Teacher (Re-Evaluation)**: `assets/template-special-education-teacher-triennial.md`
+    - [School Psychologist](assets/template-school-psychologist.md)
+    - [Special Education Teacher (Initial Evaluation)](assets/template-special-education-teacher-initial.md)
+    - [Special Education Teacher (Re-Evaluation)](assets/template-special-education-teacher-triennial.md)
 
 ## Instructions for Execution
 
