@@ -1,6 +1,6 @@
 ---
 name: psy-6a-draft-interpretation
-description: Draft professional psychoeducational evaluation report interpretation narratives across 15 assessment batteries: ASRS, BASC-3, Conners-4, CTONI-2, DP-4, EDDT, GARS-3, KABC-II NU, Vineland-3, WISC-V, WJ-IV ACH, WJ-IV Cog, WJ-IV OL, X-BASS 3.0, and YCAT-2. Use when drafting psychoeducational reports, converting raw, standard, scaled, or T-scores into domain narratives, or writing cognitive, academic, adaptive, autism, ADHD, developmental, oral language, or social-emotional interpretation sections.
+description: Draft professional psychoeducational evaluation report interpretation narratives across 15 assessment batteries (ASRS, BASC-3, Conners-4, CTONI-2, DP-4, EDDT, GARS-3, KABC-II NU, Vineland-3, WISC-V, WJ-IV ACH, WJ-IV Cog, WJ-IV OL, X-BASS 3.0, and YCAT-2). Use when drafting psychoeducational reports, converting raw, standard, scaled, or T-scores into domain narratives, or writing cognitive, academic, adaptive, autism, ADHD, developmental, oral language, or social-emotional interpretation sections.
 ---
 
 # Psychoeducational Interpretation Drafting
