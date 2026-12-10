@@ -1,0 +1,34 @@
+{
+  "name": "freepsych",
+  "owner": {
+    "name": "papadanku",
+    "url": "https://github.com/papadanku"
+  },
+  "metadata": {
+    "description": "FreePsych: an open-source plugin to help school psychologists in their work.",
+    "version": "2026.11.1"
+  },
+  "plugins": [
+    {
+      "name": "freepsych-plugin",
+      "source": "./plugin",
+      "description": "An open-source plugin to help school psychologists in their work.",
+      "version": "2026.11.1",
+      "author": {
+        "name": "papadanku",
+        "url": "https://github.com/papadanku"
+      },
+      "homepage": "https://papadanku.github.io/FreePsych/",
+      "repository": "https://github.com/papadanku/FreePsych",
+      "license": "BSD-3-Clause",
+      "keywords": [
+        "school-psychology",
+        "psychoeducational-evaluation",
+        "psychometrics",
+        "special-education",
+        "report-writing",
+        "agent-skills"
+      ]
+    }
+  ]
+}
