@@ -88,7 +88,7 @@ You need to download the repository as a `.zip` file using the following steps:
     1. Click on the **Plugins** icon on the top-left corner.
     1. Click the **Add** button in the top-right corner.
     1. Choose the **Upload plugin** option.
-    1. Drag the `.zip` file you created from the `/plugin` folder into the **Plugin file** box.
+    1. Drag and drop the downloaded `.zip` file into the **Plugin file** box.
     1. Click the **Upload** button.
     1. Wait for the installation to complete.
 1. **Enable the Plugin**:
