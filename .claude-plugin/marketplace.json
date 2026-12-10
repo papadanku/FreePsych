@@ -11,7 +11,6 @@
   "plugins": [
     {
       "name": "freepsych-plugin",
-      "source": "./plugin",
       "description": "An open-source plugin to help school psychologists in their work.",
       "version": "2026.11.1",
       "author": {
