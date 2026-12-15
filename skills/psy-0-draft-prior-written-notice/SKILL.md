@@ -1,6 +1,6 @@
 ---
 name: psy-0-draft-prior-written-notice
-description: Generate Prior Written Notice (PWN) narratives based on raw student data. Use when drafting a Prior Written Notice for an initial special education eligibility determination.
+description: Generate Prior Written Notice (PWN) narratives based on raw student data. Use when drafting a Prior Written Notice for special education evaluations, IEP/MET meetings, TAP referrals, Section 504 evaluations/plans/reviews, or IEP/504 transfer determinations.
 ---
 
 # PWN Generator
@@ -21,6 +21,10 @@ Select and follow the structure of the appropriate template file based on the co
 - [TAP Prior Written Notice - SST Referral](assets/pwn-tap-sst.md)
 - [TAP Prior Written Notice - Parent Request](assets/pwn-tap-parent-request.md)
 - [Transfer Prior Written Notice - Transfer IEP/MET](assets/pwn-transfer-iep.md)
+- [Section 504 - Determination (Initial / Re-Evaluation)](assets/pwn-504-determination.md)
+- [Section 504 - Eligibility / Plan](assets/pwn-504-eligibility.md)
+- [Section 504 - Annual Review / Re-Evaluation](assets/pwn-504-review.md)
+- [Transfer Prior Written Notice - Transfer 504 Plan](assets/pwn-transfer-504.md)
 
 ## Variables & Formatting Rules
 
