@@ -1,16 +1,38 @@
 ---
 name: psy-2-draft-background-summary
-description: "Synthesize raw parent or teacher questionnaire data into a formal, objective narrative for Section E2 of a psychoeducational evaluation report. Use when drafting background and health history summaries."
+description: Synthesizes raw parent or teacher questionnaire data into a formal, thematically organized narrative for Section E2 of a psychoeducational evaluation report. Use when drafting background, developmental, or health history summaries.
 ---
 
-# Draft Background Summary
+# Background Summary Generator (Section E2)
 
-Synthesize raw parent questionnaire or background data into a cohesive, formal summary narrative for Section E2 of a psychoeducational report.
+Convert raw parent questionnaire or background input data into cohesive, objective paragraphs grouped by clinical theme for Section E2 of a psychoeducational report.
 
-## Instructions
+## When to Use
 
-1. Attribution Phrasing: Use "The parent reported..." or "According to the parent..." as the primary attribution phrases.
-2. Data Integrity: Do not omit any data points provided in the source text.
-3. Formatting: **Bold** the student's name every single time it appears in the narrative.
-4. Thematic Organization: Format the response in logical paragraphs categorized by themes (e.g., Medical, Social-Emotional, Academic, Developmental History).
-5. Tone & Voice: Maintain a professional, objective, academic, and clinical tone using Plain English and active voice.
+- Drafting Section E2 (Background / Health & Developmental History) from parent questionnaires, intake forms, or interview notes.
+
+## Workflow
+
+1. Extract every factual detail from the source input without dropping dates, diagnoses, milestones, or observations.
+2. Group extracted facts into logical thematic paragraphs (e.g., Developmental History, Medical/Health History, Academic History, Social-Emotional/Behavioral History). Omit themes with no source data.
+3. Draft each paragraph using attribution phrasing, active voice, and plain English.
+4. Verify bolding and data completeness.
+
+## Rules
+
+- **Attribution**: Use "The parent reported..." or "According to the parent..." as the primary attribution phrasing (adapt to teacher/guardian only when the source specifies a different informant).
+- **Zero omission**: Include every data point provided in the source text.
+- **Bold student name**: **Bold** the student's name every time it appears.
+- **Tone & voice**: Objective, professional, academic, and clinical; active voice and plain English.
+
+## Gotchas
+
+- Do not blend unattributed facts into the narrative - keep statements clearly attributed to the informant so report readers distinguish reported history from tested findings.
+- Do not miss bold formatting on possessive forms or repeated mentions of the student's name (e.g., **Jordan**'s).
+
+## Validation
+
+- Every source data point is included.
+- Facts are grouped into logical thematic paragraphs.
+- Informant attribution phrasing is used consistently.
+- Every occurrence of the student's name is **bolded**.

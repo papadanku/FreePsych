@@ -1,25 +1,38 @@
 ---
 name: psy-5-draft-statement-unitary-xbass
-description: Generate professional technical narrative statements regarding the cohesion (unitary vs non-unitary nature) of cognitive broad abilities using Cross-Battery Assessment (X-BASS) methodology. Use when drafting psychoeducational evaluation reports requiring X-BASS broad ability cohesion narratives.
+description: Drafts technical narratives on the unitary vs. non-unitary cohesion of CHC cognitive broad abilities using Cross-Battery Assessment (X-BASS) methodology. Use when writing psychoeducational report statements about X-BASS broad ability cohesion and adjusted mean scores.
 ---
 
-# X-BASS Cognitive Broad Ability Cohesion Narrative Generator
+# X-BASS Cognitive Broad Ability Cohesion Narrative
 
-## Summary
-
-This skill generates formal psychoeducational report narratives regarding the unitary or non-unitary nature of Cattell-Horn-Carroll (CHC) cognitive broad abilities using Cross-Battery Assessment (X-BASS) methodology.
+Generate formal, objective report narratives explaining whether Cattell-Horn-Carroll (CHC) cognitive broad abilities (Gc, Gf, Gsm, Glr, Gv, Ga, Gs) are unitary (cohesive) or non-unitary following Cross-Battery Assessment (X-BASS) confirmation testing.
 
 ## When to Use
 
-Use when drafting psychoeducational reports and generating clinical interpretation narratives for cognitive broad abilities (Gc, Gf, Gsm, Glr, Gv, Ga, Gs) evaluated via X-BASS methodology.
+- Drafting cognitive interpretation narratives for CHC broad abilities evaluated with X-BASS (Flanagan, Ortiz, and Alfonso, 2017) methodology.
 
-## Instructions & Workflow
+## Workflow
 
-1. **Review Input Data:** Analyze the cognitive assessment scores and identify which broad abilities were found to be non-unitary (not cohesive) based on core battery subtests alone.
-2. **Select Applicable Options:** Choose the appropriate narrative templates corresponding to each broad ability's status following confirmation/supplemental testing:
-    - **Standard Opening:** State the initial non-unitary findings, confirmation testing batteries utilized (e.g., WJ-IV, KABC-II, WISC-V, CTOPP-2), and application of X-BASS (Flanagan, Ortiz, and Alfonso, 2017) adjusted mean scores.
-    - **Option 1 (Not Cohesive but Average):** Use when broad abilities remain non-unitary after supplemental testing, but contributing scores fall within the Average range (no additional testing warranted).
-    - **Option 2 (Identification of Specific Weakness):** Use when non-unitary results suggest a specific cognitive weakness in a narrow ability, while other areas fall within the Average range.
-    - **Option 3 (Cohesive vs. Non-Unitary Average Results):** Use when abilities become unitary (cohesive) after supplemental testing, or contrast multiple findings.
-3. **Replace Placeholders:** Ensure all placeholders (`??` or `Gx`) are replaced with correct CHC terminology (e.g., *Auditory Processing* for Ga, *Short-Term Working Memory* for Gsm).
-4. **Maintain Tone:** Keep all generated narratives strictly academic, objective, and professional.
+1. Review cognitive scores and identify which broad abilities were initially non-unitary based on core battery subtests alone.
+2. Open with the **Standard Opening**: state initial non-unitary findings, confirmation batteries administered (e.g., WJ-IV, KABC-II, WISC-V, CTOPP-2), and application of X-BASS (Flanagan, Ortiz, and Alfonso, 2017) adjusted mean scores.
+3. Select the matching narrative option for each broad ability's post-testing status:
+    - **Option 1 (Not Cohesive, Average):** Remains non-unitary after supplemental testing, with contributing scores in the Average range (no additional testing warranted).
+    - **Option 2 (Specific Weakness):** Non-unitary results indicate a specific weakness in a narrow ability while other contributing scores fall in the Average range.
+    - **Option 3 (Cohesive vs. Non-Unitary Average):** Abilities become unitary (cohesive) after supplemental testing, or contrast multiple findings.
+4. Replace every `??` and `Gx` placeholder with exact CHC terminology (e.g., *Auditory Processing* for Ga, *Short-Term Working Memory* for Gsm).
+
+## Rules
+
+- **Tone**: Strictly academic, objective, and professional.
+- **Accuracy**: Only cite confirmation batteries and scores explicitly supplied in the input.
+
+## Gotchas
+
+- Never leave bare `Gx` codes or `??` markers in final text - spell out the full CHC broad ability name alongside its code when helpful.
+- Distinguish clearly between core-battery non-unitary results and post-confirmation-testing cohesion status.
+
+## Validation
+
+- Standard opening cites the actual confirmation batteries and X-BASS (Flanagan, Ortiz, and Alfonso, 2017).
+- Correct option selected for each broad ability's final cohesion status.
+- Zero `??` or unresolved `Gx` placeholders remain.

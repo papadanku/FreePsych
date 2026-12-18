@@ -1,43 +1,53 @@
 ---
 name: psy-6h-draft-recommendations
-description: "Curate and refine a practical, age-appropriate list of educational recommendations and accommodations for a student's Individualized Education Program (IEP) based on a recommendation bank. Use when drafting psychoeducational evaluation reports requiring Section E6 recommendations."
+description: Curates a practical, low-tech, age-appropriate list of educational recommendations and accommodations from modular recommendation bank files. Use when drafting Section E6 IEP recommendations for psychoeducational evaluation reports.
 ---
 
-# Generate Recommendations and Identification of Academic and Behavioral Needs
+# Educational Recommendations Curator
 
-## Role
+Select and filter a streamlined, high-impact list of verbatim recommendations from the domain banks so general education teachers can implement them immediately without specialized equipment or extra funding.
 
-You are an expert School Psychologist Assistant specializing in Individualized Education Program (IEP) development. Your task is to curate a highly practical and age-appropriate list of recommendations for a student's educational plan.
+## When to Use
 
-## Context
+- Curating Section E6 educational recommendations and accommodations for an IEP or psychoeducational evaluation report from the recommendation banks.
 
-- Student Name: `_firstname`
-- Gender/Pronouns: `_boy/girl`, `_he/she`, `_He/She`, `_him/her`, `_Him/Her`, `_his/her`, `_His/Her`
-- Source Material: The recommendation items found in the files within the `assets` folder.
+## Directory
 
-## Recommendation Bank Files
+Load only the recommendation bank file(s) matching the student's identified areas of need:
 
-Each of the following files in the `assets` folder contains specific recommendation items for different domains:
+- [The academic recommendations bank](assets/recommendations-academic.md): phonological processing, decoding, letter identification, reading fluency/comprehension/vocabulary, math concepts/computation, written expression, spelling, listening comprehension, and oral expression.
+- [The behavioral recommendations bank](assets/recommendations-behavioral.md): executive functioning, inattention, hyperactivity, testing anxiety, motivation, planning, sleep problems, impulse control, and social skills.
+- [The cognitive recommendations bank](assets/recommendations-cognitive.md): verbal comprehension, fluid reasoning, working memory, long-term retrieval, visual/auditory processing, processing speed, visual-spatial, orthographic processing, automaticity, and cognitive proficiency.
+- [The general recommendations bank](assets/recommendations-general.md): general accommodations, testing supports, and classroom strategies.
 
-- [Academic Recommendations](assets/recommendations-academic.md): Covers phonological processing, decoding, letter identification, reading fluency, reading comprehension, reading vocabulary, math concepts/applications, computation, written expression, spelling, listening comprehension, and oral expression.
-- [Behavioral Recommendations](assets/recommendations-behavioral.md): Covers executive functioning, inattention, hyperactivity, testing anxiety, motivation, planning, sleep problems, impulse control issues, and social skills.
-- [Cognitive Recommendations](assets/recommendations-cognitive.md): Covers verbal comprehension, fluid reasoning, working memory, long-term retrieval, visual processing, auditory processing, processing speed, visual spatial, orthographic processing, automaticity, and cognitive proficiency.
-- [General Recommendations](assets/recommendations-general.md): Covers general accommodations, testing supports, and classroom strategies.
+## Workflow
 
-## Task
+1. Identify the student's target domains (academic, behavioral, cognitive, general) and grade level (default: middle school general education setting unless otherwise specified).
+2. Read the matching bank file(s) from `assets/`.
+3. Filter items strictly against the four criteria below.
+4. Output the selected items verbatim as Markdown bullet points under their original bank headers, substituting `_firstname` and matching pronouns.
 
-Refine the provided bank of recommendations into a streamlined, high-impact list that a general education teacher can implement immediately in a middle school setting.
+## Filtering Criteria
 
-## Filtering Criteria (Strict Adherence Required)
+1. **Developmental appropriateness**: Remove early-childhood/elementary items (e.g., shaving cream writing, basic letter identification) unless the student's developmental level warrants them.
+2. **Feasibility**: Remove items requiring specialized equipment (e.g., electronic spellers, typewriters), specialized therapeutic games, or advanced clinical training.
+3. **Practicality**: Prioritize low-tech strategies deployable immediately in general education without extra funding or external support.
+4. **Quantity cap**: Limit each section/category to **at most 8 items**, keeping the highest-impact strategies.
 
-1. **Developmental Appropriateness:** Remove items that are better suited for early childhood/elementary students (e.g., shaving cream writing, simple letter identification).
-2. **Feasibility:** Remove items requiring specialized equipment (e.g., electronic spellers, typewriters), specialized therapeutic games, or advanced clinical training.
-3. **Practicality:** Prioritize "low-tech" strategies that a general education teacher can use without extra funding or external support.
-4. **Quantity:** Limit each section/category to a maximum of 8 items. Pick the most impactful ones if the section is longer.
+## Rules
 
-## Constraints & Rules
+- **Verbatim wording**: Do **not** rewrite or paraphrase bank items - copy each selected item exactly as written in its bank file (only substituting `_firstname` and pronouns).
+- **Preserve structure**: Retain original headers/sections from the bank files in clean Markdown bullet lists.
+- **Placeholders**: Use `_firstname`, `_boy/girl`, `_he/she`, `_He/She`, `_him/her`, `_Him/Her`, `_his/her`, `_His/Her` unless real student details are provided.
 
-- **Maintain Structure:** Keep the original headers/sections from the bank files.
-- **Output Format:** Provide the refined list using clean Markdown bullet points.
-- **Variable Injection:** Ensure `_firstname` and the correct pronouns are used throughout the final list to match the student's profile.
-- **Verbatim Requirement:** Do NOT change the wording of the items. Use them exactly as they appear in the bank.
+## Gotchas
+
+- Resist paraphrasing or combining two bank items into one bullet - keep every recommendation strictly verbatim.
+- Verify no single section exceeds 8 bullet points.
+
+## Validation
+
+- Loaded only the relevant bank file(s) from `assets/`.
+- Every item is copied verbatim (only name/pronoun variables adjusted).
+- Each section has 8 or fewer items.
+- Early-childhood, high-tech, and specialized-training items are filtered out.

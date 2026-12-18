@@ -1,36 +1,57 @@
 ---
 name: psy-3-convert-grades-to-table
-description: Convert raw grade data into a structured Markdown table supporting both quarters-only and quarters-with-progress formats. Use when the user wants to format grade data, report cards, quarterly academic marks, or progress report marks into a standard Markdown table with center-aligned grade columns, bolded grades, and double dashes for missing data.
+description: Converts raw grade data or report card marks into a standardized Markdown table supporting both quarters-only and quarters-with-progress formats. Use when formatting report cards, quarterly grades, or progress report marks into a Markdown table.
 ---
 
-# psy-3-convert-grades-to-table
+# Grade Table Formatter
 
-Convert raw grade data or report card marks into a structured Markdown table, automatically selecting either the quarters-only format or the quarters-with-progress format based on the input data.
+Convert raw report card or gradebook marks into a formatted Markdown table, selecting the matching template based on whether progress report (`PRG`) marks are present.
 
 ## When to Use
 
-- The user provides raw grade data, report card exports, or quarterly academic marks and asks to format them into a Markdown table.
-- The data contains quarterly marks (`QTR 1` through `QTR 4`) with or without progress report marks (`PRG 1` through `PRG 4`).
+- Formatting raw grade exports, report cards, or quarterly marks (`QTR 1`-`QTR 4`), with or without progress report marks (`PRG 1`-`PRG 4`).
 
-## Steps
+## Workflow
 
-1. **Detect the Table Format**
-    - **Quarters Only**: Use [`Area` + `QTR 1` to `QTR 4`](assets/quarters-template.md) when the raw data only contains quarterly marks.
-    - **Quarters and Progress**: Use [`Course` + `QTR 1`/`PRG 1` through `QTR 4`/`PRG 4`](assets/quarters-progress-template.md) when the raw data includes progress report (`PRG`) marks alongside quarterly marks.
-2. **Preserve Order and Course Descriptions**
-    - Keep all courses or areas in the exact order they appear in the raw data.
-    - Do not alter, abbreviate, or shorten course titles or area descriptions.
-    - For **Quarters Only**, separate major subject areas (e.g., Language Arts, Math, Specials) with a dedicated header row within the table when applicable.
-    - For **Quarters and Progress**, keep specific grade levels or subject headers as part of the `Course` description if present in the source data.
-3. **Format Grades and Missing Cells**
-    - Bold every letter grade or completion status (e.g., **A**, **B**, **F**, **P**, **NM**, **In Progress**).
-    - Fill every empty or missing cell with a double dash (`--`).
-    - Left-align the first column (`:---`) and center-align all grade and progress columns (`:---:`).
-4. **Output Only the Table**
-    - Return only the formatted Markdown table without introductory or concluding conversational text.
+1. Detect whether the input contains `PRG` marks and select the matching template below (`Area` for quarters-only; `Course` for quarters-and-progress).
+2. Preserve exact row order and course/area descriptions - do not alter, abbreviate, or shorten titles.
+    - For quarters-only tables, separate major subject areas (e.g., Language Arts, Math, Specials) with a dedicated header row when applicable.
+    - For quarters-and-progress tables, retain grade levels or subject headers inside the `Course` column if present in the source.
+3. Bold every letter grade or completion status (e.g., **A**, **B**, **F**, **P**, **NM**, **In Progress**).
+4. Fill every empty/missing cell with unbolded `--`.
+5. Output **only** the Markdown table with no surrounding prose.
+
+## Templates
+
+### Quarters Only (`QTR 1`-`QTR 4`)
+
+Use when the input contains only quarterly marks (`Area` first column):
+
+```markdown
+| Area | QTR 1 | QTR 2 | QTR 3 | QTR 4 |
+| :--- | :---: | :---: | :---: | :---: |
+| **Subject Area Header** | | | | |
+| Course or Area Description | **A** | **B** | -- | -- |
+```
+
+### Quarters and Progress (`QTR` + `PRG`)
+
+Use when the input includes progress report (`PRG`) marks alongside quarterly marks (`Course` first column):
+
+```markdown
+| Course | QTR 1 | PRG 1 | QTR 2 | PRG 2 | QTR 3 | PRG 3 | QTR 4 | PRG 4 |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Course Title or Description | **A** | **P** | **B** | **In Progress** | -- | -- | -- | -- |
+```
 
 ## Gotchas
 
-- Do not mix up the first-column header: use `Area` for quarters-only tables and `Course` for quarters-with-progress tables.
-- Never leave blank cells or `N/A`; always use `--` for missing marks.
-- Do not bold `--` in empty cells; only bold actual grades or completion statuses.
+- Do not swap the first-column header: use `Area` for quarters-only and `Course` for quarters-and-progress.
+- Never leave blank cells or write `N/A`; always use unbolded `--`.
+
+## Validation
+
+- Correct template selected (`Area` vs. `Course`).
+- First column is left-aligned (`:---`); all grade/progress columns are center-aligned (`:---:`).
+- Actual grades/statuses are **bolded**; missing cells are unbolded `--`.
+- Row order and course names match source verbatim, with no extra prose.

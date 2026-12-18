@@ -1,42 +1,51 @@
 ---
 name: psy-6c-draft-summary-strengths-needs
-description: "Generate professional qualitative evaluation summary narratives for a student's academic, functional, and behavioral strengths and educational needs. Use when drafting psychoeducational evaluation reports requiring strengths summaries, needs summaries, or combined strengths and needs summaries."
+description: Drafts qualitative narrative paragraphs for a student's Academic, Functional, and Behavioral Strengths and/or Educational Needs. Use when drafting the Strengths, Needs, or combined Strengths and Needs summary sections of a psychoeducational evaluation report.
 ---
 
-# Qualitative Strengths and Educational Needs Summary Generator
+# Qualitative Strengths and Educational Needs Summary
 
-Use this skill to create descriptive, objective summaries of a student's academic, functional, and behavioral strengths and/or educational needs for a psychoeducational evaluation report.
+Synthesize raw assessment data, teacher/parent input, and classroom observations into objective, qualitative paragraphs for Strengths and/or Educational Needs.
 
 ## When to Use
 
-- Drafting the **Strengths** section (Academic Strengths, Functional Strengths, Behavioral Strengths) of a psychoeducational report.
-- Drafting the **Educational Needs** section (Academic Needs, Functional Needs, Behavioral Needs) of a psychoeducational report.
-- Drafting both **Strengths and Needs** together from raw assessment data, teacher/parent input, and classroom observations.
+- Drafting the **Strengths** section (`Academic Strengths`, `Functional Strengths`, `Behavioral Strengths`).
+- Drafting the **Educational Needs** section (`Academic Needs`, `Functional Needs`, `Behavioral Needs`).
+- Drafting both **Strengths and Needs** together (all six paragraphs).
 
-## Instructions for AI
+## Directory
 
-You are a School Psychologist Assistant. Synthesize raw assessment data and observations into distinct, qualitative paragraphs. Depending on the user's request, output the three Strengths paragraphs, the three Needs paragraphs, or all six paragraphs.
+Load the domain reference and matching template(s) before drafting:
 
-### Rules
+- [The cognitive and academic domain definitions](references/cognitive-and-academic-domains.md): standard definitions for Cognitive Abilities (Gc, Gf, Gsm, Glr, Gv, Ga, Gs) and Academic Skills domains.
+- [The strengths output style template](assets/strengths-template.md): example style for Academic, Functional, and Behavioral Strengths (up to 300 words each).
+- [The educational needs output style template](assets/needs-template.md): example style for Academic, Functional, and Behavioral Needs (up to 300 words each).
 
-- **Constraints**: Keep each paragraph up to 300 words.
-- **Content**: Provide a qualitative, descriptive summary. Do not use numbers, T-scores, or Standard Scores.
-- **Formatting**:
-    - For strengths, output three paragraphs with the headers: `Academic Strengths`, `Functional Strengths`, and `Behavioral Strengths`.
-    - For needs, output three paragraphs with the headers: `Academic Needs`, `Functional Needs`, and `Behavioral Needs`.
-    - If the user requests both, output the three Strengths paragraphs followed by the three Needs paragraphs.
-- **Focus**:
-    - In Strengths paragraphs, focus only on what the student can do.
-    - In Needs paragraphs, focus on areas where the student requires support or further skill development.
-- **Objectivity**: Stay objective. Describe strengths, deficits, and needs without adding personal commentary, judgmental language, or implications about future performance.
-- **Style**: Write in Plain English using Active Voice.
-- **Tone**: Avoid using unnecessary adverbs.
-- **Variables**: Substitute all placeholders when student details are provided (or preserve them if drafting a template): `_firstname`, `_boy/girl`, `_he/she`, `_He/She`, `_him/her`, `_His/Her`, `_him/herself`, etc.
-- **Domain Grounding**: Describe the student's performance using their listed Academic, Functional, and Behavioral areas and descriptions, referencing Cognitive Abilities and Academic Skills domains where applicable.
-- **Domain Capitalization**: Use Name Case when mentioning domains, such as Cognitive & Academic domains (e.g., Auditory Processing, Reading Comprehension, Written Expression). If the input data also has domains in Name Case, use Name Case for those domains.
+## Workflow
 
-## Resources and Templates
+1. Read [the cognitive and academic domain definitions](references/cognitive-and-academic-domains.md) plus the needed template file(s) from `assets/` (`strengths-template.md`, `needs-template.md`, or both).
+2. Group evidence from the input into Academic, Functional, and Behavioral areas.
+3. Draft the requested paragraphs (3 for Strengths, 3 for Needs, or 6 total in Strengths-then-Needs order).
+4. Verify word counts, no-number constraint, Name Case domain capitalization, and objectivity.
 
-- Read [Domain Definitions](references/cognitive-and-academic-domains.md) for standard definitions of Cognitive Abilities (Gc, Gf, Gsm, Glr, Gv, Ga, Gs) and Academic Skills domains.
-- Read [Strengths Template](assets/strengths-template.md) for the Example Output Style for Academic Strengths, Functional Strengths, and Behavioral Strengths (each paragraph up to 300 words).
-- Read [Needs Template](assets/needs-template.md) for the Example Output Style for Academic Needs, Functional Needs, and Behavioral Needs (each paragraph up to 300 words).
+## Rules
+
+- **Length**: Each paragraph up to 300 words.
+- **No numbers**: Provide qualitative descriptions only - omit raw numbers, T-scores, and Standard Scores.
+- **Exact headers**: Use `Academic Strengths`, `Functional Strengths`, `Behavioral Strengths` and/or `Academic Needs`, `Functional Needs`, `Behavioral Needs`.
+- **Strict separation**: Strengths paragraphs state only what the student can do; Needs paragraphs state only areas requiring support or skill development.
+- **Domain capitalization**: Use Name Case for Cognitive and Academic domains (e.g., Auditory Processing, Reading Comprehension, Written Expression) and any input domains written in Name Case.
+- **Style**: Plain English, active voice, objective tone; omit unnecessary adverbs, judgmental phrasing, and predictions about future performance.
+- **Placeholders**: Substitute `_firstname`, `_boy/girl`, `_he/she`, `_He/She`, `_him/her`, `_His/Her`, `_him/herself` when student details are provided (or retain them for reusable templates).
+
+## Gotchas
+
+- Do not sneak deficits into Strengths paragraphs (e.g., "while still struggling with...") or strengths into Needs paragraphs - keep them strictly separated.
+- Double-check that zero numeric scores appear anywhere in the paragraphs.
+
+## Validation
+
+- Loaded `references/cognitive-and-academic-domains.md` and required `assets/` template(s).
+- Correct 3 or 6 headers used in exact order.
+- Every paragraph is 300 words or fewer and contains zero scores/numbers.
+- Cognitive and Academic domains use Name Case.

@@ -1,32 +1,41 @@
 ---
 name: psy-6-draft-testing-observation
-description: Converts testing observation notes, behavioral metrics, and subtest observations into narrative paragraph-form summaries for psychoeducational evaluation reports (Section E6 C - Observations During Testing). Use when drafting or formatting testing observation summaries for school psychologists or special education teachers.
+description: Converts testing observation notes, behavioral metrics, and subtest observations into narrative paragraph-form summaries for Section E6 Part C (Observations During Testing). Use when drafting testing observation summaries for school psychologists or special education teachers.
 ---
 
-# E6 Draft Testing Observation
+# Testing Observation Summary Generator (Section E6 Part C)
 
-## Summary
+Transform raw testing observation metrics and subtest notes into plain-English, objective narrative paragraphs using the matching evaluator template.
 
-This skill takes raw testing observation notes or behavioral metric inputs and generates professional, objective, plain-English narrative paragraph templates for psychoeducational evaluation reports (Section E6 Part C: Observations During Testing). Templates are stored as modular files inside the `assets/` folder.
+## When to Use
 
-## Inputs & Requirements
+- Drafting Section E6 Part C (Observations During Testing) from general behavioral factors (conversational proficiency, cooperation, activity level, attention/concentration, self-confidence, care in responding, response to difficult tasks) and/or academic subtest observations (e.g., Letter-Word Identification, Applied Problems, Spelling, Passage Comprehension, Calculation, Writing Samples, Word Attack, Oral Reading, Fluency subtests, Reading Recall, Number Matrices).
 
-The input expected by this skill includes testing observation variables such as:
+## Directory
 
-- **General Behavioral Factors**: Level of conversational proficiency, Level of cooperation, Level of activity, Attention and concentration, Self-confidence, Care in responding, Response to difficult tasks.
-- **Academic Subtest Observations**: Letter-Word Identification, Applied Problems, Spelling, Passage Comprehension, Calculation, Writing Samples, Word Attack, Oral Reading, Sentence Reading Fluency, Math Facts Fluency, Sentence Writing Fluency, Reading Recall, Number Matrices, or any other administered subtests.
+Load only the template(s) matching the requested evaluator role(s):
 
-## Key Rules
+- [The school psychologist testing observation template](assets/template-school-psychologist.md): school psychologist observations.
+- [The special education teacher initial evaluation template](assets/template-special-education-teacher-initial.md): special education teacher observations for an initial evaluation.
+- [The special education teacher re-evaluation template](assets/template-special-education-teacher-triennial.md): special education teacher observations for a triennial/re-evaluation.
 
-1. **Plain English & Active Voice**: Write clearly, directly, and objectively using active voice.
-2. **Zero Data Omission**: Do not omit any observed area, subtest behavior, or behavioral metric provided in the input.
-3. **Structured Paragraph Summaries**: Format the output into structured narrative paragraph-form templates by loading the corresponding templates from the `assets/` directory:
-    - [School Psychologist](assets/template-school-psychologist.md)
-    - [Special Education Teacher (Initial Evaluation)](assets/template-special-education-teacher-initial.md)
-    - [Special Education Teacher (Re-Evaluation)](assets/template-special-education-teacher-triennial.md)
+## Workflow
 
-## Instructions for Execution
+1. Identify the evaluator role(s) and evaluation type (initial vs. re-evaluation).
+2. Read the matching template file(s) from `assets/`.
+3. Draft plain-English, active-voice narrative paragraphs incorporating every observed behavioral metric and subtest note from the input.
 
-1. Receive raw observation metrics or placeholder values for the student's testing session.
-2. Read the appropriate template file(s) from the `assets/` folder based on the required evaluator role(s).
-3. Draft plain-English narrative paragraphs for each required evaluator role incorporating all observed metrics and subtest details.
+## Rules
+
+- **Zero omission**: Include every behavioral factor and subtest observation provided.
+- **Plain English & active voice**: Write clearly, directly, and objectively without subjective assumptions.
+
+## Gotchas
+
+- Special education teacher observations use **different** templates for initial vs. triennial/re-evaluation - confirm which type applies before loading the file.
+
+## Validation
+
+- Matching evaluator role and evaluation-type template(s) loaded from `assets/`.
+- Every provided behavioral factor and subtest observation is included.
+- Narrative uses plain English, active voice, and an objective tone.
