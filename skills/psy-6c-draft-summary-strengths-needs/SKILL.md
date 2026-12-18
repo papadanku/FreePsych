@@ -45,7 +45,7 @@ Load the domain reference and matching template(s) before drafting:
 
 ## Validation
 
-- Loaded `references/cognitive-and-academic-domains.md` and required `assets/` template(s).
-- Correct 3 or 6 headers used in exact order.
-- Every paragraph is 300 words or fewer and contains zero scores/numbers.
-- Cognitive and Academic domains use Name Case.
+- [ ] Loaded `references/cognitive-and-academic-domains.md` and required `assets/` template(s).
+- [ ] Correct 3 or 6 headers used in exact order.
+- [ ] Every paragraph is 300 words or fewer and contains zero scores/numbers.
+- [ ] Cognitive and Academic domains use Name Case.

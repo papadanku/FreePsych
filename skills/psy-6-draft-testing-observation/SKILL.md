@@ -36,6 +36,6 @@ Load only the template(s) matching the requested evaluator role(s):
 
 ## Validation
 
-- Matching evaluator role and evaluation-type template(s) loaded from `assets/`.
-- Every provided behavioral factor and subtest observation is included.
-- Narrative uses plain English, active voice, and an objective tone.
+- [ ] Matching evaluator role and evaluation-type template(s) loaded from `assets/`.
+- [ ] Every provided behavioral factor and subtest observation is included.
+- [ ] Narrative uses plain English, active voice, and an objective tone.

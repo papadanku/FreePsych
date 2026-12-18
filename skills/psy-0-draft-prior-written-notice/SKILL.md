@@ -50,7 +50,7 @@ Load only the template matching the meeting or evaluation scenario:
 
 ## Validation
 
-- Correct scenario template loaded from `assets/`.
-- Zero `??` placeholders remain.
-- Every date and every instance of the student's name is **bolded**.
-- Pronouns match consistently throughout.
+- [ ] Correct scenario template loaded from `assets/`.
+- [ ] Zero `??` placeholders remain.
+- [ ] Every date and every instance of the student's name is **bolded**.
+- [ ] Pronouns match consistently throughout.

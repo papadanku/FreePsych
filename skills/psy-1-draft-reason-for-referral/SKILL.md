@@ -66,6 +66,6 @@ The school team initiated a referral for an initial evaluation for _firstname to
 
 ## Validation
 
-- Matches the correct referral scenario.
-- Output is a single cohesive paragraph in active voice.
-- Contains no predetermining language about eligibility outcomes.
+- [ ] Matches the correct referral scenario.
+- [ ] Output is a single cohesive paragraph in active voice.
+- [ ] Contains no predetermining language about eligibility outcomes.

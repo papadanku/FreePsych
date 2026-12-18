@@ -40,6 +40,6 @@ The District uses a Severe Discrepancy model for SLD identification. This model 
 
 ## Validation
 
-- Both `??` markers and all bracketed score/area fields are replaced.
-- Every occurrence of the student's name is **bolded**.
-- Predicted vs. actual score comparison accurately supports the stated eligibility conclusion.
+- [ ] Both `??` markers and all bracketed score/area fields are replaced.
+- [ ] Every occurrence of the student's name is **bolded**.
+- [ ] Predicted vs. actual score comparison accurately supports the stated eligibility conclusion.

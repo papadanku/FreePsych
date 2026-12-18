@@ -37,6 +37,6 @@ Convert raw classroom observation notes from any input format into cohesive, obj
 
 ## Validation
 
-- Every detail from the source notes (behaviors, interactions, timestamps, settings) appears in the narrative.
-- Sentences use active voice and plain English.
-- Tone is clinical, neutral, and strictly grounded in observable behavior.
+- [ ] Every detail from the source notes (behaviors, interactions, timestamps, settings) appears in the narrative.
+- [ ] Sentences use active voice and plain English.
+- [ ] Tone is clinical, neutral, and strictly grounded in observable behavior.

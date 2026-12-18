@@ -47,7 +47,7 @@ Load only the recommendation bank file(s) matching the student's identified area
 
 ## Validation
 
-- Loaded only the relevant bank file(s) from `assets/`.
-- Every item is copied verbatim (only name/pronoun variables adjusted).
-- Each section has 8 or fewer items.
-- Early-childhood, high-tech, and specialized-training items are filtered out.
+- [ ] Loaded only the relevant bank file(s) from `assets/`.
+- [ ] Every item is copied verbatim (only name/pronoun variables adjusted).
+- [ ] Each section has 8 or fewer items.
+- [ ] Early-childhood, high-tech, and specialized-training items are filtered out.

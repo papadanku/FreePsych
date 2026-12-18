@@ -51,7 +51,7 @@ Use when the input includes progress report (`PRG`) marks alongside quarterly ma
 
 ## Validation
 
-- Correct template selected (`Area` vs. `Course`).
-- First column is left-aligned (`:---`); all grade/progress columns are center-aligned (`:---:`).
-- Actual grades/statuses are **bolded**; missing cells are unbolded `--`.
-- Row order and course names match source verbatim, with no extra prose.
+- [ ] Correct template selected (`Area` vs. `Course`).
+- [ ] First column is left-aligned (`:---`); all grade/progress columns are center-aligned (`:---:`).
+- [ ] Actual grades/statuses are **bolded**; missing cells are unbolded `--`.
+- [ ] Row order and course names match source verbatim, with no extra prose.

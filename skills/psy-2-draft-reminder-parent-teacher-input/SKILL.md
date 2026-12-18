@@ -58,5 +58,5 @@ If you have any questions, please contact me using the information below.
 
 ## Validation
 
-- Both Teacher and Parent/Guardian templates are included (unless user narrowed to one).
-- Unprovided fields remain as exact bracketed placeholders.
+- [ ] Both Teacher and Parent/Guardian templates are included (unless user narrowed to one).
+- [ ] Unprovided fields remain as exact bracketed placeholders.

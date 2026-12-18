@@ -34,7 +34,7 @@ Format raw benchmark assessment results into a strict, report-ready Markdown tab
 
 ## Validation
 
-- Header row and alignment row (`:--- | :---: | :---: | :---:`) match verbatim.
-- Numeric scores and percentiles are **bolded**; missing cells are unbolded `--`.
-- Row order and benchmark names are unchanged from input.
-- Response contains only the Markdown table.
+- [ ] Header row and alignment row (`:--- | :---: | :---: | :---:`) match verbatim.
+- [ ] Numeric scores and percentiles are **bolded**; missing cells are unbolded `--`.
+- [ ] Row order and benchmark names are unchanged from input.
+- [ ] Response contains only the Markdown table.

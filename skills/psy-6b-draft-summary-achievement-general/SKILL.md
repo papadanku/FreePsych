@@ -32,7 +32,7 @@ Produce a single, qualitative summary paragraph comparing informant/rater perspe
 
 ## Validation
 
-- Exactly one paragraph, 250 words or fewer.
-- Zero scores, T-scores, percentiles, or raw metrics appear.
-- Assessed areas and classifiers are capitalized.
-- Every occurrence of the student's name is **bolded**.
+- [ ] Exactly one paragraph, 250 words or fewer.
+- [ ] Zero scores, T-scores, percentiles, or raw metrics appear.
+- [ ] Assessed areas and classifiers are capitalized.
+- [ ] Every occurrence of the student's name is **bolded**.

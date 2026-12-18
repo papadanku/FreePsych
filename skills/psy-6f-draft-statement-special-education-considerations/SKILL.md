@@ -73,5 +73,5 @@ Generate objective narratives documenting whether additions or modifications to 
 
 ## Validation
 
-- Every listed service, eligibility, goal date, and accommodation matches the input data.
-- Active voice, plain English, and consistent pronouns used throughout.
+- [ ] Every listed service, eligibility, goal date, and accommodation matches the input data.
+- [ ] Active voice, plain English, and consistent pronouns used throughout.

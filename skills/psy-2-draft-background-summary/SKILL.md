@@ -32,7 +32,7 @@ Convert raw parent questionnaire or background input data into cohesive, objecti
 
 ## Validation
 
-- Every source data point is included.
-- Facts are grouped into logical thematic paragraphs.
-- Informant attribution phrasing is used consistently.
-- Every occurrence of the student's name is **bolded**.
+- [ ] Every source data point is included.
+- [ ] Facts are grouped into logical thematic paragraphs.
+- [ ] Informant attribution phrasing is used consistently.
+- [ ] Every occurrence of the student's name is **bolded**.

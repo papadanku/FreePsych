@@ -42,6 +42,6 @@ Thank you.
 
 ## Validation
 
-- No back-to-back `---` separator lines remain.
-- `[OPTIONAL]` prefix is removed or the entire line is dropped.
-- All placeholders are either filled from user input or left cleanly intact.
+- [ ] No back-to-back `---` separator lines remain.
+- [ ] `[OPTIONAL]` prefix is removed or the entire line is dropped.
+- [ ] All placeholders are either filled from user input or left cleanly intact.

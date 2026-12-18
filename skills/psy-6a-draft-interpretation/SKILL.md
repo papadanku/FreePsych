@@ -79,7 +79,7 @@ Load only the reference and template pair(s) matching the battery (or batteries)
 
 ## Validation
 
-- Both the matching `references/` guide and `assets/` template were loaded.
-- Every score classification matches the battery's exact scale direction and cutoff table.
-- Disagreements across raters are stated explicitly rather than flattened.
-- Zero unresolved placeholders (`??`, `[Score]`, `[Classification]`, `[Range]`) or mismatched pronouns remain.
+- [ ] Both the matching `references/` guide and `assets/` template were loaded.
+- [ ] Every score classification matches the battery's exact scale direction and cutoff table.
+- [ ] Disagreements across raters are stated explicitly rather than flattened.
+- [ ] Zero unresolved placeholders (`??`, `[Score]`, `[Classification]`, `[Range]`) or mismatched pronouns remain.

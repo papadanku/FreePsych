@@ -61,6 +61,6 @@ Produce concise, objective narratives for Section E6 (Other/EL) explaining wheth
 
 ## Validation
 
-- Matches the student's actual language status and removes irrelevant example details.
-- Clearly distinguishes disability from language proficiency.
-- Pronouns and capitalization match throughout.
+- [ ] Matches the student's actual language status and removes irrelevant example details.
+- [ ] Clearly distinguishes disability from language proficiency.
+- [ ] Pronouns and capitalization match throughout.

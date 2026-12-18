@@ -111,7 +111,7 @@ _firstname is reading significantly below grade level. Because of _his/her limit
 
 ## Validation
 
-- Specific cognitive/behavioral deficits are explicitly linked to curriculum impact.
-- Clear section headers organize the narrative.
-- Zero leftover `??` markers or unverified sample scores/ages remain.
-- Present tense, active voice, and accurate pronouns used throughout.
+- [ ] Specific cognitive/behavioral deficits are explicitly linked to curriculum impact.
+- [ ] Clear section headers organize the narrative.
+- [ ] Zero leftover `??` markers or unverified sample scores/ages remain.
+- [ ] Present tense, active voice, and accurate pronouns used throughout.

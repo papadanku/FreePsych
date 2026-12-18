@@ -61,6 +61,6 @@ The team reviewed _firstname's educational history to determine if a lack of app
 
 ## Validation
 
-- Every flagged factor has its own cohesive paragraph.
-- Each paragraph states both potential impact and the team's rule-out rationale.
-- All pronouns and student placeholders are consistent and accurate.
+- [ ] Every flagged factor has its own cohesive paragraph.
+- [ ] Each paragraph states both potential impact and the team's rule-out rationale.
+- [ ] All pronouns and student placeholders are consistent and accurate.

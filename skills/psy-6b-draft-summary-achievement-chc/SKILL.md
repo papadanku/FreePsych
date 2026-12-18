@@ -40,6 +40,6 @@ The District uses a dual discrepancy-consistency model for SLD identification ut
 
 ## Validation
 
-- Both `??` markers (grade and service duration) and all bracketed fields are replaced.
-- Every occurrence of the student's name is **bolded**.
-- Meets/does-not-meet SLD phrasing matches the provided data.
+- [ ] Both `??` markers (grade and service duration) and all bracketed fields are replaced.
+- [ ] Every occurrence of the student's name is **bolded**.
+- [ ] Meets/does-not-meet SLD phrasing matches the provided data.

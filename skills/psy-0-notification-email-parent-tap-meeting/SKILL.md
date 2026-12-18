@@ -41,6 +41,6 @@ Thank you.
 
 ## Validation
 
-- Receipt date/time and 10-school-day timeline are preserved.
-- `[OPTIONAL]` tag is resolved (either removed with the sentence kept, or the whole line removed).
-- Only user-provided details replace bracketed placeholders.
+- [ ] Receipt date/time and 10-school-day timeline are preserved.
+- [ ] `[OPTIONAL]` tag is resolved (either removed with the sentence kept, or the whole line removed).
+- [ ] Only user-provided details replace bracketed placeholders.

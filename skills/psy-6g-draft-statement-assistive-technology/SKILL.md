@@ -43,6 +43,6 @@ Generate concise, objective narratives documenting the multidisciplinary team's 
 
 ## Validation
 
-- Determination matches the team's findings (no AT vs. specialized AT needed).
-- District name is accurate or updated from input.
-- Present tense, active voice, and consistent pronouns used throughout.
+- [ ] Determination matches the team's findings (no AT vs. specialized AT needed).
+- [ ] District name is accurate or updated from input.
+- [ ] Present tense, active voice, and consistent pronouns used throughout.

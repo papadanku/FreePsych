@@ -33,6 +33,6 @@ Generate formal, objective report narratives explaining whether Cattell-Horn-Car
 
 ## Validation
 
-- Standard opening cites the actual confirmation batteries and X-BASS (Flanagan, Ortiz, and Alfonso, 2017).
-- Correct option selected for each broad ability's final cohesion status.
-- Zero `??` or unresolved `Gx` placeholders remain.
+- [ ] Standard opening cites the actual confirmation batteries and X-BASS (Flanagan, Ortiz, and Alfonso, 2017).
+- [ ] Correct option selected for each broad ability's final cohesion status.
+- [ ] Zero `??` or unresolved `Gx` placeholders remain.
